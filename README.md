@@ -61,10 +61,16 @@ Open your web browser and navigate to:
 
 * **Manager Dashboard:** `http://localhost/wholesale_distrb388/manager_nv.php`
 
-## Support & Maintenance
 
-If you need technical support, setup assistance, or custom features added to your system, please reach out via:
+## Application Screenshots
 
-* **Email:** desydanq@gmail.com
+### 1. Cashier Interface
+![Cashier Interface](screenshots/cashier-interface.png)
 
-* **WhatsApp:** +233274604031
+### 2. Manager Dashboard
+![Manager Dashboard](screenshots/manager-dashboard.png)
+
+### 3. Completed Checkout
+![Completed Checkout](screenshots/completed-checkout.png)
+
+
